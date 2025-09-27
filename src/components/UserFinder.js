@@ -13,7 +13,7 @@ class UserFinder extends Component {
   constructor() {
     super();
     this.state = {
-      filteredUsers: null,
+      filteredUsers: [],
       searchTerm: "",
     };
   }
